@@ -1,0 +1,32 @@
+
+.contactHero{
+    position:relative;
+    background-image: url('../assets/hero3.jpg');
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    filter: brightness(100%);
+    display: flex;
+    justify-content: center;
+    height: 300px;
+}
+.contactHero::before{
+    content: "";
+    position: absolute;
+    top:0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4);
+}
+
+.contactHero h2{
+    position: relative;
+    z-index: 2;
+    font-size: 70px;
+}
+.contactInput{
+    width: 500px;
+    height: 25px;
+    border: none;
+}

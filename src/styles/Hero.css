@@ -1,0 +1,45 @@
+.heroContainer{
+    position:relative;
+    background-image: url('../assets/blog1.png');
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    filter: brightness(100%);
+    display: flex;
+    justify-content: flex-start;
+    gap: 20px;
+    height: 600px;
+
+}
+.heroTitle{
+    position: relative;
+    max-width: 600px;
+    padding-left: 50px;
+    color: white;
+}
+.heroTitle p{
+    color: white;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+.heroTitle h2{
+    font-size: 36px;
+    margin: 10px 0;
+    font-weight: bolder;
+}
+.heroBtn{
+    width: 200px;
+    padding: 12px;
+    margin: 10px auto;
+    background-color:red ;
+    color: white;
+    border: none;
+    border-radius:10px ;
+    font-size: 20px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+.heroBtn:hover{
+    background-color: white;
+    color: red;
+}
